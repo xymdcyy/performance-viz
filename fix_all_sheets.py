@@ -6,8 +6,8 @@ import re
 import openpyxl
 warnings.filterwarnings('ignore')
 
-EXCEL_FILE = 'd:/代码/26年2月KA及智屏渠道业绩分析表格.xlsx'
-OUTPUT_DIR = 'd:/代码/业绩分析可视化_26年2月'
+EXCEL_FILE = '/Users/yimingxu/Dev/26年2月KA及智屏渠道业绩分析表格.xlsx'
+OUTPUT_DIR = '/Users/yimingxu/Dev/archive/代码仓库/业绩分析可视化_26年2月'
 
 if not os.path.exists(os.path.join(OUTPUT_DIR, 'json')):
     os.makedirs(os.path.join(OUTPUT_DIR, 'json'))

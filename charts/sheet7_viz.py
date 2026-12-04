@@ -5,7 +5,7 @@ matplotlib.use('Agg')
 plt.rcParams['font.sans-serif'] = ['SimHei', 'Microsoft YaHei']
 plt.rcParams['axes.unicode_minus'] = False
 
-with open(r'd:\代码\业绩分析可视化_26年2月\charts\sheet7.json', 'r', encoding='utf-8') as f:
+with open(r'/Users/yimingxu/Dev/archive/代码仓库/业绩分析可视化_26年2月/charts/sheet7.json', 'r', encoding='utf-8') as f:
     data = json.load(f)
 
 flat_data = data['flat']
@@ -78,7 +78,7 @@ axes[1].grid(axis='y', alpha=0.3)
 plt.xticks(rotation=45, ha='right')
 
 plt.tight_layout()
-plt.savefig(r'd:\代码\业绩分析可视化_26年2月\charts\sheet7_区域汇总.png', dpi=150, bbox_inches='tight')
+plt.savefig(r'/Users/yimingxu/Dev/archive/代码仓库/业绩分析可视化_26年2月/charts/sheet7_区域汇总.png', dpi=150, bbox_inches='tight')
 plt.close()
 
 customers = ['苏宁', '五星']
@@ -138,7 +138,7 @@ axes[1].legend()
 axes[1].grid(axis='y', alpha=0.3)
 
 plt.tight_layout()
-plt.savefig(r'd:\代码\业绩分析可视化_26年2月\charts\sheet7_客户对比.png', dpi=150, bbox_inches='tight')
+plt.savefig(r'/Users/yimingxu/Dev/archive/代码仓库/业绩分析可视化_26年2月/charts/sheet7_客户对比.png', dpi=150, bbox_inches='tight')
 plt.close()
 
 print('可视化完成！')

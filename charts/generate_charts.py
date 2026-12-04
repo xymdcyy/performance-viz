@@ -8,7 +8,7 @@ import matplotlib
 matplotlib.rcParams['font.sans-serif'] = ['SimHei', 'Microsoft YaHei', 'Arial Unicode MS']
 matplotlib.rcParams['axes.unicode_minus'] = False
 
-with open(r'D:\代码\业绩分析可视化_26年2月\json\sheet1.json', 'r', encoding='utf-8') as f:
+with open(r'/Users/yimingxu/Dev/archive/代码仓库/业绩分析可视化_26年2月/json/sheet1.json', 'r', encoding='utf-8') as f:
     data = json.load(f)
 
 records = data['data']
@@ -119,7 +119,7 @@ ax_bar.legend(loc='upper right', ncol=2, fontsize=9, framealpha=0.9)
 ax_bar.spines['top'].set_visible(False)
 ax_bar.spines['right'].set_visible(False)
 
-fig.savefig(r'D:\代码\业绩分析可视化_26年2月\charts\sales_dashboard.png', 
+fig.savefig(r'/Users/yimingxu/Dev/archive/代码仓库/业绩分析可视化_26年2月/charts/sales_dashboard.png', 
             dpi=150, bbox_inches='tight', facecolor='#f8f9fa', edgecolor='none')
 plt.close()
 
@@ -183,10 +183,10 @@ for i in range(len(labels)):
     if i % 3 == 0 and i > 0:
         ax_heatmap.axhline(y=i-0.5, color='gray', linewidth=1.5, linestyle='--')
 
-fig2.savefig(r'D:\代码\业绩分析可视化_26年2月\charts\heatmap.png', 
+fig2.savefig(r'/Users/yimingxu/Dev/archive/代码仓库/业绩分析可视化_26年2月/charts/heatmap.png', 
              dpi=150, bbox_inches='tight', facecolor='#f8f9fa', edgecolor='none')
 plt.close()
 
 print('图表已保存:')
-print('  - D:\\代码\\业绩分析可视化_26年2月\\charts\\sales_dashboard.png')
-print('  - D:\\代码\\业绩分析可视化_26年2月\\charts\\heatmap.png')
+print('  - /Users/yimingxu/Dev/archive/代码仓库/业绩分析可视化_26年2月/charts/sales_dashboard.png')
+print('  - /Users/yimingxu/Dev/archive/代码仓库/业绩分析可视化_26年2月/charts/heatmap.png')

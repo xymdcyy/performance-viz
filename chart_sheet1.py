@@ -8,7 +8,7 @@ import os
 plt.rcParams['font.sans-serif'] = ['Microsoft YaHei', 'SimHei']
 plt.rcParams['axes.unicode_minus'] = False
 
-OUTPUT_DIR = r'd:\代码\业绩分析可视化_26年2月\charts'
+OUTPUT_DIR = r'/Users/yimingxu/Dev/archive/代码仓库/业绩分析可视化_26年2月/charts'
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 COLOR_BLUE = '#4472C4'
@@ -196,7 +196,7 @@ def draw_sheet1_charts(data, title_prefix, output_prefix):
     save_chart(fig, f'{output_prefix}_毛利率净利.png')
 
 if __name__ == '__main__':
-    base_path = r'd:\代码\业绩分析可视化_26年2月\json'
+    base_path = r'/Users/yimingxu/Dev/archive/代码仓库/业绩分析可视化_26年2月/json'
     print("Processing Sheet1...")
     data1 = load_json(os.path.join(base_path, 'sheet1.json'))
     draw_sheet1_charts(data1['data'], data1['title'], 'sheet1')

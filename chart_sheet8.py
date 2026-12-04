@@ -7,7 +7,7 @@ import numpy as np
 matplotlib.rcParams['font.sans-serif'] = ['SimHei', 'Microsoft YaHei', 'Arial Unicode MS']
 matplotlib.rcParams['axes.unicode_minus'] = False
 
-with open(r"d:\代码\业绩分析可视化_26年2月\sheet8_output.json", "r", encoding="utf-8") as f:
+with open(r"/Users/yimingxu/Dev/archive/代码仓库/业绩分析可视化_26年2月/sheet8_output.json", "r", encoding="utf-8") as f:
     data = json.load(f)
 
 df = pd.DataFrame(data)
@@ -67,7 +67,7 @@ ax1.legend(lines1 + lines2, labels1 + labels2, loc='upper right', fontsize=10)
 plt.title('26年2月KA及智屏渠道业绩分析', fontsize=14, fontweight='bold', pad=20)
 plt.tight_layout()
 
-output_path = r"d:\代码\业绩分析可视化_26年2月\chart_sheet8.png"
+output_path = r"/Users/yimingxu/Dev/archive/代码仓库/业绩分析可视化_26年2月/chart_sheet8.png"
 plt.savefig(output_path, dpi=150, bbox_inches='tight')
 print(f"Chart saved: {output_path}")
 

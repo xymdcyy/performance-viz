@@ -11,8 +11,8 @@ plt.rcParams['axes.unicode_minus'] = False
 
 
 
-json_path = r'D:\代码\业绩分析可视化_26年2月\json\sheet1.json'
-output_dir = r'D:\代码\业绩分析可视化_26年2月\charts'
+json_path = r'/Users/yimingxu/Dev/archive/代码仓库/业绩分析可视化_26年2月/json/sheet1.json'
+output_dir = r'/Users/yimingxu/Dev/archive/代码仓库/业绩分析可视化_26年2月/charts'
 
 with open(json_path, 'r', encoding='utf-8') as f:
     data = json.load(f)

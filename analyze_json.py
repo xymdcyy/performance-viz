@@ -1,7 +1,7 @@
 import json
 import pandas as pd
 
-with open(r"d:\代码\业绩分析可视化_26年2月\sheet8_output.json", "r", encoding="utf-8") as f:
+with open(r"/Users/yimingxu/Dev/archive/代码仓库/业绩分析可视化_26年2月/sheet8_output.json", "r", encoding="utf-8") as f:
     data = json.load(f)
 
 df = pd.DataFrame(data)
